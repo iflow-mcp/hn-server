@@ -1,0 +1,1 @@
+{"serverConfig": "{\"mcpServers\":{\"hn-server\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/hn-server\"],\"values\":{}}}}"}

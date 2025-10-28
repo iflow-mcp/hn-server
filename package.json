@@ -1,7 +1,10 @@
 {
-  "name": "hn-server",
+  "name": "@iflow-mcp/hn-server",
   "version": "0.1.0",
   "description": "MCP server for fetching and parsing Hacker News stories",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
   "bin": {
     "hn-server": "./build/index.js"
